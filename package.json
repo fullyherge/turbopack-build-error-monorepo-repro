@@ -1,5 +1,5 @@
 {
-  "name": "turbopack-build-error-monorepo-repro",
+  "name": "repo",
   "private": true,
   "scripts": {
     "build": "turbo run build",

@@ -1,0 +1,11 @@
+{
+  "name": "@repo/test-package",
+  "version": "1.0.0",
+  "description": "",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "dependencies": {
+    "@repo/test-package-dependency": "workspace:*"
+  }
+}
